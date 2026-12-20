@@ -1,0 +1,571 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2126181211211259904"
+      ]
+    },
+    "author_id": "1658373974647259137",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+          "id": "1557696802391859201",
+          "name": "Entertainment & Leisure Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Top level interests and hobbies groupings, like Food or Travel",
+          "id": "65",
+          "name": "Interests and Hobbies Vertical"
+        },
+        "entity": {
+          "id": "1280550787207147521",
+          "name": "Arts & culture"
+        }
+      },
+      {
+        "domain": {
+          "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+          "id": "66",
+          "name": "Interests and Hobbies Category"
+        },
+        "entity": {
+          "description": "Visual Arts",
+          "id": "1046577790353428480",
+          "name": "Visual arts"
+        }
+      },
+      {
+        "domain": {
+          "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+          "id": "130",
+          "name": "Multimedia Franchise"
+        },
+        "entity": {
+          "id": "1389699903270449153",
+          "name": "My Little Pony"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Visual Arts",
+          "id": "1046577790353428480",
+          "name": "Visual arts"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Television",
+          "id": "1072937043393560576",
+          "name": "Television"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1265660441822281728",
+          "name": "Art"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1276514328007467008",
+          "name": "Movies & TV"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1280550787207147521",
+          "name": "Arts & culture"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1283481313492652032",
+          "name": "Family & nostalgic"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1389699903270449153",
+          "name": "My Little Pony"
+        }
+      }
+    ],
+    "conversation_id": "2126181284645093469",
+    "created_at": "2026-11-27T05:08:15.000Z",
+    "display_text_range": [
+      0,
+      157
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-27T06:08:15.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2126181284645093469"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 32,
+          "start": 28,
+          "tag": "MLP"
+        },
+        {
+          "end": 46,
+          "start": 33,
+          "tag": "MyLittlePony"
+        },
+        {
+          "end": 54,
+          "start": 47,
+          "tag": "MLPFIM"
+        },
+        {
+          "end": 66,
+          "start": 55,
+          "tag": "KingSombra"
+        },
+        {
+          "end": 81,
+          "start": 67,
+          "tag": "KingSombraxOC"
+        },
+        {
+          "end": 91,
+          "start": 82,
+          "tag": "selfship"
+        },
+        {
+          "end": 101,
+          "start": 92,
+          "tag": "yumeship"
+        },
+        {
+          "end": 111,
+          "start": 102,
+          "tag": "OCxCanon"
+        },
+        {
+          "end": 119,
+          "start": 112,
+          "tag": "fanart"
+        },
+        {
+          "end": 126,
+          "start": 120,
+          "tag": "myart"
+        },
+        {
+          "end": 135,
+          "start": 127,
+          "tag": "ponyart"
+        },
+        {
+          "end": 143,
+          "start": 136,
+          "tag": "mlpart"
+        },
+        {
+          "end": 157,
+          "start": 144,
+          "tag": "DoNotKinThis"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/q91qvGw1iU",
+          "end": 181,
+          "expanded_url": "https://x.com/MaoWuYaoQWQ/status/2126181284645093469/video/1",
+          "media_key": "13_2126181211211259904",
+          "start": 158,
+          "url": "https://t.co/q91qvGw1iU"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126181284645093469",
+    "lang": "en",
+    "media_metadata": [
+      {
+        "media_key": "13_2126181211211259904"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "Do not kin my self-insert \n\n#MLP #MyLittlePony #MLPFIM #KingSombra #KingSombraxOC #selfship #yumeship #OCxCanon #fanart #myart\n#ponyart #mlpart #DoNotKinThis https://t.co/q91qvGw1iU"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 37733,
+        "height": 720,
+        "media_key": "13_2126181211211259904",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2126181211211259904/img/lMbOqvtx4X4feP_i.jpg",
+        "public_metrics": {
+          "view_count": 0
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2126181211211259904/vid/avc1/378x270/eHAgxRbYdljZKf05.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2126181211211259904/vid/avc1/504x360/yrUtqdN3km3N0Xzr.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2126181211211259904/vid/avc1/1008x720/CNJIxxOSXjhLAlaR.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2126181211211259904/pl/j4gVqdOGQ1qZ3chK.m3u8"
+          }
+        ],
+        "width": 1008
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2126181211211259904"
+          ]
+        },
+        "author_id": "1658373974647259137",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "id": "1280550787207147521",
+              "name": "Arts & culture"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Visual Arts",
+              "id": "1046577790353428480",
+              "name": "Visual arts"
+            }
+          },
+          {
+            "domain": {
+              "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+              "id": "130",
+              "name": "Multimedia Franchise"
+            },
+            "entity": {
+              "id": "1389699903270449153",
+              "name": "My Little Pony"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Visual Arts",
+              "id": "1046577790353428480",
+              "name": "Visual arts"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Television",
+              "id": "1072937043393560576",
+              "name": "Television"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1265660441822281728",
+              "name": "Art"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1276514328007467008",
+              "name": "Movies & TV"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1280550787207147521",
+              "name": "Arts & culture"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1283481313492652032",
+              "name": "Family & nostalgic"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1389699903270449153",
+              "name": "My Little Pony"
+            }
+          }
+        ],
+        "conversation_id": "2126181284645093469",
+        "created_at": "2026-11-27T05:08:15.000Z",
+        "display_text_range": [
+          0,
+          157
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T06:08:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126181284645093469"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 32,
+              "start": 28,
+              "tag": "MLP"
+            },
+            {
+              "end": 46,
+              "start": 33,
+              "tag": "MyLittlePony"
+            },
+            {
+              "end": 54,
+              "start": 47,
+              "tag": "MLPFIM"
+            },
+            {
+              "end": 66,
+              "start": 55,
+              "tag": "KingSombra"
+            },
+            {
+              "end": 81,
+              "start": 67,
+              "tag": "KingSombraxOC"
+            },
+            {
+              "end": 91,
+              "start": 82,
+              "tag": "selfship"
+            },
+            {
+              "end": 101,
+              "start": 92,
+              "tag": "yumeship"
+            },
+            {
+              "end": 111,
+              "start": 102,
+              "tag": "OCxCanon"
+            },
+            {
+              "end": 119,
+              "start": 112,
+              "tag": "fanart"
+            },
+            {
+              "end": 126,
+              "start": 120,
+              "tag": "myart"
+            },
+            {
+              "end": 135,
+              "start": 127,
+              "tag": "ponyart"
+            },
+            {
+              "end": 143,
+              "start": 136,
+              "tag": "mlpart"
+            },
+            {
+              "end": 157,
+              "start": 144,
+              "tag": "DoNotKinThis"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/q91qvGw1iU",
+              "end": 181,
+              "expanded_url": "https://x.com/MaoWuYaoQWQ/status/2126181284645093469/video/1",
+              "media_key": "13_2126181211211259904",
+              "start": 158,
+              "url": "https://t.co/q91qvGw1iU"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126181284645093469",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2126181211211259904"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "Do not kin my self-insert \n\n#MLP #MyLittlePony #MLPFIM #KingSombra #KingSombraxOC #selfship #yumeship #OCxCanon #fanart #myart\n#ponyart #mlpart #DoNotKinThis https://t.co/q91qvGw1iU"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-05-16T07:29:14.000Z",
+        "description": "🇨🇳|04年|我是不可視貓巫咬.请叫我小巫｜绘画｜infp｜全职画师｜",
+        "id": "1658373974647259137",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126181284645093469",
+        "name": "༒不可視貓巫咬༒",
+        "pinned_tweet_id": "2076562861653135848",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1658373974647259137/1794634145",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2121475437197225984/sUcakQ6K_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 72,
+          "following_count": 97,
+          "like_count": 1193,
+          "listed_count": 0,
+          "media_count": 46,
+          "tweet_count": 93
+        },
+        "url": "",
+        "username": "MaoWuYaoQWQ",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
